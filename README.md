@@ -155,7 +155,7 @@ The canonical org harness ([`harness/EEA-HARNESS.md`](harness/EEA-HARNESS.md)) i
 | `plone-frontend-developer` | Plone/Volto frontend engineering for any EEA project or add-on | frontend | Self-contained (EEA-specific) |
 | `plone-backend-developer` | Plone 6 backend development for any EEA project | backend | Self-contained (EEA-specific) |
 | `volto-cypress-writer` | Cypress E2E for Plone/Volto add-ons and projects | frontend | Self-contained (EEA-specific) |
-| `caveman` | Ultra-compressed communication mode for token-efficient responses | productivity | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) |
+| `caveman` | Answer-first terse style with ultra-compressed and Classical Chinese modes | productivity | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) |
 | `grill-me` | Relentlessly interview a plan or design until every branch is resolved | productivity | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `handoff` | Compact a conversation into a handoff document for the next agent | productivity | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `security-audit` | Multi-phase security audit with independently verified, machine-readable findings | security | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |

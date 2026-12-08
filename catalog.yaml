@@ -7,6 +7,7 @@ skills:
       source: sickn33/antigravity-awesome-skills
       path: skills/docker-expert
       url: https://github.com/sickn33/antigravity-awesome-skills
+      revision: 595eabf38537b79382c29f56f585cfc69e9052c9
     triggers:
       - docker
       - container
@@ -28,6 +29,7 @@ skills:
       source: vercel-labs/agent-skills
       path: skills/composition-patterns
       url: https://github.com/vercel-labs/agent-skills
+      revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
     triggers:
       - composition
       - compound components
@@ -47,6 +49,7 @@ skills:
       source: vercel-labs/agent-skills
       path: skills/react-best-practices
       url: https://github.com/vercel-labs/agent-skills
+      revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
     triggers:
       - react
       - nextjs
@@ -69,6 +72,7 @@ skills:
       source: vercel-labs/agent-skills
       path: skills/react-native-skills
       url: https://github.com/vercel-labs/agent-skills
+      revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
     triggers:
       - react native
       - expo
@@ -90,6 +94,7 @@ skills:
       source: vercel-labs/agent-skills
       path: skills/react-view-transitions
       url: https://github.com/vercel-labs/agent-skills
+      revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
     triggers:
       - view transitions
       - animation
@@ -110,6 +115,7 @@ skills:
       source: vercel-labs/agent-skills
       path: skills/web-design-guidelines
       url: https://github.com/vercel-labs/agent-skills
+      revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
     triggers:
       - design review
       - accessibility
@@ -117,7 +123,7 @@ skills:
       - UI review
       - web design
       - best practices
-    version: "1.0.0"
+    version: "1.1.0"
     eeaspecific: false
     added_date: "2026-05-04"
     notes: Upstream copy with EEA-OVERRIDES.md referencing EEA Design System and WCAG 2.1 AA accessibility standards
@@ -268,14 +274,17 @@ skills:
     notes: EEA-original skill covering Cypress for Plone/Volto add-ons and projects; discovers the project specPattern and commands instead of hardcoding them.
   - id: caveman
     name: Caveman
-    description: Ultra-compressed communication mode for token-efficient, terse responses with adjustable intensity levels.
+    description: Answer-first terse style with ultra-compressed and Classical Chinese modes.
     category: productivity
     upstream:
       source: JuliusBrussee/caveman
       path: skills/caveman
       url: https://github.com/JuliusBrussee/caveman
+      revision: c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97
     triggers:
       - caveman
+      - ultracave
+      - megacave
       - terse
       - less tokens
       - brief
@@ -283,7 +292,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-09-18"
-    notes: Frozen fork of JuliusBrussee/caveman as of 2026-09-18; differs from current upstream.
+    notes: Pinned fork of JuliusBrussee/caveman at the revision recorded above. This package bundles the upstream ultracave and megacave sibling modes.
   - id: grill-me
     name: Grill Me
     description: Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree.
@@ -292,6 +301,7 @@ skills:
       source: mattpocock/skills
       path: skills/productivity/grill-me
       url: https://github.com/mattpocock/skills
+      revision: 9169c92c5e536f285f006f878095963b4afc675e
     triggers:
       - grill me
       - stress-test plan
@@ -300,7 +310,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-09-18"
-    notes: Frozen fork of mattpocock/skills as of 2026-09-18; differs from current upstream.
+    notes: Pinned fork of mattpocock/skills at the revision recorded above. This package inlines the upstream grilling procedure for hosts without a separate Skill tool.
   - id: handoff
     name: Handoff
     description: Compact the current conversation into a handoff document for another agent to pick up.
@@ -309,6 +319,7 @@ skills:
       source: mattpocock/skills
       path: skills/productivity/handoff
       url: https://github.com/mattpocock/skills
+      revision: 9169c92c5e536f285f006f878095963b4afc675e
     triggers:
       - handoff
       - context transfer
@@ -317,7 +328,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-09-18"
-    notes: Frozen fork of mattpocock/skills as of 2026-09-18; differs from current upstream. The upstream `argument-hint` frontmatter field was removed for Agent Skills spec compliance.
+    notes: Pinned fork of mattpocock/skills at the revision recorded above. The top-level `argument-hint` field is omitted for Agent Skills specification compliance.
 
   - id: security-audit
     name: Security Audit
@@ -327,6 +338,7 @@ skills:
       source: cloudflare/security-audit-skill
       path: skills/security-audit
       url: https://github.com/cloudflare/security-audit-skill
+      revision: c1c8a8c1471069fb0e188eeaff69b8e8db6564a8
     triggers:
       - security audit
       - security review
@@ -337,7 +349,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-16"
-    notes: Frozen fork of cloudflare/security-audit-skill as of 2026-11-16. SKILL.md links to 19 sibling companion files (phase prompts, report schema, Node.js validators) distributed via the COMPANION-FILES.txt manifest.
+    notes: Pinned fork of cloudflare/security-audit-skill at the revision recorded above. SKILL.md links to sibling companion files distributed via the COMPANION-FILES.txt manifest.
 
   - id: unslop
     name: Unslop
@@ -347,6 +359,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/unslop
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - unslop
       - ai tells
@@ -356,7 +369,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed; description normalized for trigger matching.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed; description normalized for trigger matching.
 
   - id: technical-writing
     name: Technical Writing
@@ -366,6 +379,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/technical-writing
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - technical writing
       - write docs
@@ -376,7 +390,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed.
 
   - id: benchmark-checklist
     name: Benchmark Checklist
@@ -386,6 +400,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/benchmark-checklist
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - benchmark
       - speedup
@@ -396,7 +411,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed. The "Other perf material" section references pstack playbooks (Perf issue, Hillclimb) that are not yet ported.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed. The "Other perf material" section references pstack playbooks (Perf issue, Hillclimb) that are not yet ported.
 
   - id: tdd
     name: TDD
@@ -406,6 +421,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/tdd
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - tdd
       - failing test
@@ -415,7 +431,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed; description prefixed with a summary sentence.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed; description prefixed with a summary sentence.
 
   - id: blast-radius
     name: Blast Radius
@@ -425,6 +441,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/blast-radius
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - blast radius
       - what could this break
@@ -433,7 +450,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed. The `how`/`why` companion skills are not yet ported; references to them are descriptive only.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed. The `how`/`why` companion skills are not yet ported; references to them are descriptive only.
 
   - id: correct
     name: Correct
@@ -443,6 +460,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/correct
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - correct
       - same mistake again
@@ -452,7 +470,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed.
 
   - id: engineering-principles
     name: Engineering Principles
@@ -462,6 +480,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/principle-* (24 skills consolidated)
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - engineering principles
       - laziness protocol
@@ -472,7 +491,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Consolidated port of the 24 pstack principle-leaf skills (v0.15.43) as of 2026-11-18. The single-skill form with an inline index is an EEA choice; upstream ships 24 separate skills. Leaf files are byte-identical to upstream rule text, distributed via the COMPANION-FILES.txt manifest.
+    notes: Consolidated port of the 24 pstack principle-leaf skills at the revision recorded above. The single-skill form with an inline index is an EEA choice; upstream ships 24 separate skills. Leaf files match the current upstream rule text and ship via COMPANION-FILES.txt.
 
   - id: show-me-your-work
     name: Show Me Your Work
@@ -482,6 +501,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/show-me-your-work
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - decision trail
       - audit trail
@@ -491,7 +511,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed. Ships references/decision-log-template.tsv (references/ copied whole) and scripts/log.sh via COMPANION-FILES.txt.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed. Ships references/decision-log-template.tsv (references/ copied whole) and scripts/log.sh via COMPANION-FILES.txt.
 
   - id: create-verification-skill
     name: Create Verification Skill
@@ -501,6 +521,7 @@ skills:
       source: cursor/plugins
       path: pstack/skills/create-verification-skill
       url: https://github.com/cursor/plugins
+      revision: faa9c56d0f8034ef75948c7f0dc411ff2d950251
     triggers:
       - verification skill
       - control skill
@@ -510,7 +531,7 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-11-18"
-    notes: Frozen fork of cursor/plugins pstack v0.15.43 as of 2026-11-18. Upstream `disable-model-invocation` frontmatter field removed. Section 5 points at /maintain-verification-skill, which is not ported. The EEA override re-maps the generated-skill path from .cursor/skills to .opencode/skills.
+    notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed. Section 5 points at /maintain-verification-skill, which is not ported. The EEA override re-maps the generated-skill path from .cursor/skills to .opencode/skills.
 # Future skills placeholder
 # - chart: Data visualization and chart generation
 # - doc: Technical documentation generation

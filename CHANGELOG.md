@@ -6,6 +6,25 @@ This project uses **date-based versioning** (YYYY-MM-DD) rather than semantic ve
 
 ---
 
+## 2026-12-08 — Sync upstream skill sources
+
+### Changed
+- Fast-forwarded `main` to `origin/main` at `2e5fd09`.
+- Compared all 19 upstream-backed skills with their source repositories' current default branches and recorded the exact source revisions in `catalog.yaml`.
+- Refreshed stale skill instructions and companion references, including Docker, React view transitions, Web Design Guidelines, `grill-me`, `handoff`, and Caveman. `security-audit` already matched upstream.
+- Updated Web Design Guidelines to upstream version `1.1.0` and bundled the upstream `grilling`, `ultracave`, and `megacave` procedures into the existing single-skill packages where current upstream now delegates to sibling skills.
+- Kept EEA skill names and normalized frontmatter; omitted upstream-only invocation hints that do not meet this repository's Agent Skills conventions.
+
+### Upstream revisions
+- `cursor/plugins`: `faa9c56d0f8034ef75948c7f0dc411ff2d950251`
+- `vercel-labs/agent-skills`: `5a37a6329fbad3666c3207392a6a7c0110e92efb`
+- `sickn33/antigravity-awesome-skills`: `595eabf38537b79382c29f56f585cfc69e9052c9`
+- `mattpocock/skills`: `9169c92c5e536f285f006f878095963b4afc675e`
+- `cloudflare/security-audit-skill`: `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8`
+- `JuliusBrussee/caveman`: `c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97`
+
+---
+
 ## 2026-11-19 — Add Codex Support
 
 ### Added

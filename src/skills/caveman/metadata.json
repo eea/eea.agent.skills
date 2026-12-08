@@ -1,7 +1,7 @@
 {
   "id": "caveman",
   "name": "Caveman",
-  "description": "Ultra-compressed communication mode for token-efficient, terse responses with adjustable intensity levels.",
+  "description": "Answer-first terse communication mode that removes filler while preserving technical details, with ultracave and Classical Chinese megacave modes.",
   "version": "1.0.0",
   "eeaspecific": false,
   "upstream": {
@@ -12,6 +12,8 @@
   "added_date": "2026-09-18",
   "triggers": [
     "caveman",
+    "ultracave",
+    "megacave",
     "terse",
     "less tokens",
     "brief",

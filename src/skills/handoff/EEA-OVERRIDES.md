@@ -1,6 +1,6 @@
 # EEA-Specific Overrides
 <!-- EEA-Overrides-Version: 1.0 -->
-<!-- Last-Sync: 2026-09-18 -->
+<!-- Last-Sync: 2026-12-08 -->
 
 ## EEA-Specific Patterns
 
@@ -14,7 +14,7 @@ broadly applicable.
 
 - Upstream source: https://github.com/mattpocock/skills
 - License: MIT
-- Frozen fork: copied 2026-09-18; differs from the current upstream.
-- The upstream `argument-hint` frontmatter field was removed for Agent Skills
-  specification compliance (only `allowed-tools`, `compatibility`, `description`,
-  `license`, `metadata`, and `name` are permitted).
+- The upstream now includes a top-level `argument-hint` frontmatter field. This
+  package omits it because the Agent Skills specification permits only
+  `allowed-tools`, `compatibility`, `description`, `license`, `metadata`, and
+  `name` at the top level.
