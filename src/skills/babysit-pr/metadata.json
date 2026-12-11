@@ -1,0 +1,21 @@
+{
+  "id": "babysit-pr",
+  "name": "Babysit PR",
+  "description": "Watch a pull request through CI and review bots with one watcher, verify and fix real findings, keep the branch current, and stop when the merge gate passes.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/babysit-pr",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "babysit",
+    "watch pr",
+    "monitor pr",
+    "ci failing on pr",
+    "review bot findings"
+  ]
+}

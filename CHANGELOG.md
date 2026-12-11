@@ -6,6 +6,29 @@ This project uses **date-based versioning** (YYYY-MM-DD) rather than semantic ve
 
 ---
 
+## 2026-12-10 — Add Six tstack Pull Request Workflow Skills
+
+### Added
+- Six new skills under `src/skills/` from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT, by Theo Browne) at revision `1a1d7b076a633d31a33b2f3b984b7f9a9351246d`, per `docs/decisions/tstack-evaluation.md`:
+  - `leaving-pr-comments` — attribution note, secrets check, and direct style for every GitHub comment an agent posts on the user's behalf
+  - `file-pr` — concise PR that leads with the problem and carries a Verification section
+  - `babysit-pr` — watch a PR through CI and review bots with one watcher and fix real findings; ships `scripts/pr-wait` via `COMPANION-FILES.txt`
+  - `modernize` — bring an old PR up to date, deciding MODERNIZE, REWORK, or CLOSE before pushing
+  - `takeover` — finish someone else's PR, branch, or agent thread while keeping their credit
+  - `council` — parallel review by strong models from different providers, looping until they agree
+- Each skill ships `EEA-OVERRIDES.md` and `metadata.json`; `catalog.yaml` entries and `README.md` skills table rows for all six.
+
+### Why
+EEA had no skills for the pull request lifecycle after the code is written. These six are generic, self-contained as a set (every cross-skill reference resolves inside it), and work in Claude Code, Codex, and OpenCode, with T3 Code tools used only when present.
+
+### Notes
+- The EEA overrides replace upstream's "no permanent test by default" stance with the Jenkins and SonarQube coverage gate, map checks to Jenkins, SonarQube, and Trivy, add develop-vs-master base selection and CHANGELOG checks, and keep the harness rules on commit confirmation and merging (MAND-03, OPS-04).
+- `babysit-pr`: `pr-wait --until ready` waits for Greptile or Macroscope, which most EEA repositories do not have; the override says to use `--until green`.
+- `council` members depend on what the developer has (provider subscriptions or the EEA AI Gateway). Cross-model review of EEA code by external providers is allowed, except for secrets, personal data, or files marked confidential.
+- Not ported: `full-send` (autonomous merge conflicts with OPS-04 and MAND-03), `full-stop` and `sol-loop` (candidates for an EEA variant), `catch-up` (second wave).
+
+---
+
 ## 2026-12-08 — Sync upstream skill sources
 
 ### Changed

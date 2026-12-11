@@ -1,0 +1,21 @@
+{
+  "id": "takeover",
+  "name": "Takeover",
+  "description": "Finish someone else's PR, branch, or agent thread while preserving the original contributors' credit and verifying the result independently.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/takeover",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "take over",
+    "takeover",
+    "finish this pr",
+    "continue this branch",
+    "adopt pr"
+  ]
+}

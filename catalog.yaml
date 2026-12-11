@@ -532,6 +532,127 @@ skills:
     eeaspecific: false
     added_date: "2026-11-18"
     notes: Pinned fork of cursor/plugins pstack at the revision recorded above. Upstream `disable-model-invocation` frontmatter field removed. Section 5 points at /maintain-verification-skill, which is not ported. The EEA override re-maps the generated-skill path from .cursor/skills to .opencode/skills.
+
+  - id: leaving-pr-comments
+    name: Leaving PR Comments
+    description: Formats every GitHub comment an agent posts on the user's behalf with a model attribution note, a secrets check, and a direct evidence-first style.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/leaving-pr-comments
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - pr comment
+      - review reply
+      - reply to reviewer
+      - resolve thread
+      - comment on github
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork. Used by file-pr, babysit-pr, modernize, and takeover. EEA override adds the SEC-02 internal-infrastructure check.
+
+  - id: file-pr
+    name: File PR
+    description: Files a concise pull request that leads with the problem, carries a Verification section, and names the model and harness that made the change.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/file-pr
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - file a pr
+      - open a pr
+      - create pull request
+      - pr description
+      - pr title
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork. EEA override adds Conventional Commits titles, develop-vs-master base selection, CHANGELOG and docs checks, and replaces the no-permanent-test default with the Jenkins and SonarQube coverage gate.
+
+  - id: babysit-pr
+    name: Babysit PR
+    description: Watches a pull request through CI and review bots with one watcher, verifies and fixes real findings, keeps the branch current, and stops at the merge gate.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/babysit-pr
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - babysit
+      - watch pr
+      - monitor pr
+      - ci failing on pr
+      - review bot findings
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork. Ships scripts/pr-wait (Python 3 stdlib plus gh, Linux and macOS) via COMPANION-FILES.txt. EEA override maps the gate to Jenkins, SonarQube, and Trivy and says to use pr-wait --until green where Greptile and Macroscope are absent.
+
+  - id: modernize
+    name: Modernize
+    description: Brings an old pull request up to date. Decides MODERNIZE, REWORK, or CLOSE before pushing, then rebases with range-diff checks and force-with-lease.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/modernize
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - modernize
+      - rebase pr
+      - old pr
+      - stale pr
+      - update branch
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork. EEA override covers develop-based PRs, Docker-based checks, and Plone or Volto major upgrades on the base.
+
+  - id: takeover
+    name: Takeover
+    description: Finishes someone else's PR, branch, or agent thread while preserving the original contributors' credit and verifying the result independently.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/takeover
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - take over
+      - takeover
+      - finish this pr
+      - continue this branch
+      - adopt pr
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork. Depends on modernize, file-pr, babysit-pr, and leaving-pr-comments, all ported in the same PR.
+
+  - id: council
+    name: Council
+    description: Gets review or feedback from strong models of different providers in parallel, verifies their findings, and loops until they agree while limiting scope creep.
+    category: software-development
+    upstream:
+      source: t3dotgg/tstack
+      path: skills/council
+      url: https://github.com/t3dotgg/tstack
+      revision: 1a1d7b076a633d31a33b2f3b984b7f9a9351246d
+    triggers:
+      - council
+      - multi-model review
+      - cross-model review
+      - second opinion
+      - review panel
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-10"
+    notes: Frozen fork with an enriched description (upstream says only to trigger on 'council'). EEA override makes members depend on the developer's subscriptions or the EEA AI Gateway, allows a two-provider council, and maps delegation to OpenCode and Codex.
+
 # Future skills placeholder
 # - chart: Data visualization and chart generation
 # - doc: Technical documentation generation
