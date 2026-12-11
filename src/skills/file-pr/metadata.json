@@ -1,0 +1,21 @@
+{
+  "id": "file-pr",
+  "name": "File PR",
+  "description": "File a concise pull request that leads with the problem, carries a Verification section, and names the model and harness that made the change.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/file-pr",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "file a pr",
+    "open a pr",
+    "create pull request",
+    "pr description",
+    "pr title"
+  ]
+}

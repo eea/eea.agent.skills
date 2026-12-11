@@ -168,6 +168,12 @@ The canonical org harness ([`harness/EEA-HARNESS.md`](harness/EEA-HARNESS.md)) i
 | `engineering-principles` | 24 engineering principles; inline index + one rule per leaf file | software-development | [cursor/plugins (pstack)](https://github.com/cursor/plugins/tree/main/pstack) |
 | `show-me-your-work` | TSV decision trail for long or unattended work, cross-model audit | software-development | [cursor/plugins (pstack)](https://github.com/cursor/plugins/tree/main/pstack) |
 | `create-verification-skill` | Generate project-local verify skills with a seeded feature map | software-development | [cursor/plugins (pstack)](https://github.com/cursor/plugins/tree/main/pstack) |
+| `leaving-pr-comments` | Attribution note, secrets check, and direct style for agent-posted GitHub comments | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `file-pr` | Concise problem-first PR with a Verification section | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `babysit-pr` | Watch a PR through CI and review bots, fix real findings; ships `pr-wait` | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `modernize` | Rebase an old PR and decide MODERNIZE, REWORK, or CLOSE | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `takeover` | Finish someone else's PR, branch, or thread and keep their credit | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `council` | Parallel review by models from different providers until they agree | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
 
 ### Installing Skills
 

@@ -1,0 +1,21 @@
+{
+  "id": "modernize",
+  "name": "Modernize",
+  "description": "Bring an old pull request up to date. Decide MODERNIZE, REWORK, or CLOSE before pushing, then rebase with range-diff checks and force-with-lease.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/modernize",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "modernize",
+    "rebase pr",
+    "old pr",
+    "stale pr",
+    "update branch"
+  ]
+}

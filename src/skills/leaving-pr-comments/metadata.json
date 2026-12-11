@@ -1,0 +1,21 @@
+{
+  "id": "leaving-pr-comments",
+  "name": "Leaving PR Comments",
+  "description": "Format every GitHub comment an agent posts on the user's behalf with a model attribution note, a secrets check, and a direct, evidence-first style.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/leaving-pr-comments",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "pr comment",
+    "review reply",
+    "reply to reviewer",
+    "resolve thread",
+    "comment on github"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "council",
+  "name": "Council",
+  "description": "Get review or feedback from strong models of different providers in parallel, verify their findings, and loop until they agree, while fighting scope creep.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": {
+    "source": "t3dotgg/tstack",
+    "path": "skills/council",
+    "url": "https://github.com/t3dotgg/tstack",
+    "revision": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d"
+  },
+  "added_date": "2026-12-10",
+  "triggers": [
+    "council",
+    "multi-model review",
+    "cross-model review",
+    "second opinion",
+    "review panel"
+  ]
+}
