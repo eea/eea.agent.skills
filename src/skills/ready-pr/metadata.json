@@ -1,0 +1,13 @@
+{
+  "id": "ready-pr",
+  "name": "Ready PR",
+  "description": "Take a task end to end, unattended, to a pull request ready for the user to merge. Proves, reviews, files, and babysits the PR, then stops at the merge gate without merging.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": null,
+  "added_date": "2026-12-12",
+  "triggers": [
+    "ready-pr",
+    "ready pr"
+  ]
+}
