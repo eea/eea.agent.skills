@@ -653,6 +653,22 @@ skills:
     added_date: "2026-12-10"
     notes: Frozen fork with an enriched description (upstream says only to trigger on 'council'). EEA override makes members depend on the developer's subscriptions or the EEA AI Gateway, allows a two-provider council, and maps delegation to OpenCode and Codex.
 
+  - id: review-loop
+    name: Review Loop
+    description: One reviewer model from a different provider reviews a change in a budgeted loop (default 3 rounds) with severity grading and a findings ledger, until both agents agree.
+    category: software-development
+    upstream: null
+    triggers:
+      - review loop
+      - review before pr
+      - second model review
+      - reviewer loop
+      - loop review
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-12"
+    notes: Adapted (not a frozen fork) from the sol-loop skill in t3dotgg/tstack (MIT) at 1a1d7b0. The reviewer is any strong model from another provider the developer can reach, instead of GPT Sol, and delegation is mapped to T3 Code, OpenCode, Codex, and Claude Code. No upstream to re-sync.
+
 # Future skills placeholder
 # - chart: Data visualization and chart generation
 # - doc: Technical documentation generation
