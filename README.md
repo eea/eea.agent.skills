@@ -174,6 +174,7 @@ The canonical org harness ([`harness/EEA-HARNESS.md`](harness/EEA-HARNESS.md)) i
 | `modernize` | Rebase an old PR and decide MODERNIZE, REWORK, or CLOSE | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
 | `takeover` | Finish someone else's PR, branch, or thread and keep their credit | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
 | `council` | Parallel review by models from different providers until they agree | software-development | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) |
+| `review-loop` | One other-provider reviewer in a budgeted loop until both agents agree | software-development | Adapted from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) `sol-loop` |
 
 ### Installing Skills
 

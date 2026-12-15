@@ -18,8 +18,8 @@ Port six skills in one PR as frozen forks (upstream body unchanged except where 
 Not ported:
 
 - `full-send`: merges autonomously and overrides project "ask first" rules for testing. Conflicts with OPS-04, MAND-03, and OPS-02.
-- `full-stop`: never merges, but depends on `full-send` and `sol-loop`. A candidate for an EEA-authored variant that stops at the Jenkins and SonarQube gate.
-- `sol-loop`: hardcoded to one model (GPT Sol). A candidate for a provider-neutral "second-opinion loop".
+- `full-stop`: never merges, but depends on `full-send` and `sol-loop`. Replaced by `ready-pr` (see Follow-up decisions).
+- `sol-loop`: hardcoded to one model (GPT Sol). Replaced by `review-loop` (see Follow-up decisions).
 - `catch-up`: authorizes closing PRs and depends on T3 Code's thread tools. Second wave, with an override that asks before closing.
 
 ## Cross-model review policy
@@ -32,6 +32,15 @@ Sending EEA source code to external model providers for review is allowed: most 
 - Checks: Jenkins, SonarQube, and Trivy are the gate. Most EEA repositories have no Greptile or Macroscope, so `pr-wait` runs with `--until green`.
 - Base branch: many EEA repositories have `master` as default branch but take feature PRs on `develop`. Target where recent feature PRs merged.
 - Harness rules win over upstream autonomy: commit confirmation (MAND-01 to MAND-03) and no merge without an explicit request (OPS-04).
+
+## Follow-up decisions (2026-12-12)
+
+- `sol-loop` is replaced by `review-loop`, a provider-neutral rewrite (not a frozen fork, `upstream: null`). The reviewer is a strong model from another provider the developer can reach. Chosen over a one-member `council` because the round budget and severity rules keep the diff small.
+- `full-stop` is replaced by `ready-pr`, an EEA-authored skill that takes a task to a ready-to-merge PR without merging. Decided:
+  - Triggering `ready-pr` is the explicit confirmation for committing and pushing on the task's own branch, without asking per commit. It never pushes to `main`, `master`, `develop`, or release branches, and never merges.
+  - It does not skip a project's "ask first" rules for test methods unless the project opts in through its `AGENTS.md`.
+  - Trigger name `ready-pr`, because upstream's "full stop" also fires on an emphatic sentence ending, and `/ship` is already a Claude Code command.
+- `catch-up` stays out of this repo; it serves heavy agent-thread users more than most EEA developers.
 
 ## Gotchas Discovered
 

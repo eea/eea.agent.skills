@@ -1,0 +1,16 @@
+{
+  "id": "review-loop",
+  "name": "Review Loop",
+  "description": "One reviewer model from a different provider reviews a change in a budgeted loop (default 3 rounds) with severity grading and a findings ledger, until both agents agree.",
+  "version": "1.0.0",
+  "eeaspecific": false,
+  "upstream": null,
+  "added_date": "2026-12-12",
+  "triggers": [
+    "review loop",
+    "review before pr",
+    "second model review",
+    "reviewer loop",
+    "loop review"
+  ]
+}

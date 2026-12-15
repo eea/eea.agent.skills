@@ -6,6 +6,21 @@ This project uses **date-based versioning** (YYYY-MM-DD) rather than semantic ve
 
 ---
 
+## 2026-12-12 — Add review-loop Skill
+
+### Added
+- `review-loop` — one reviewer model from a different provider reviews a change in a budgeted loop (default 3 rounds, up to 5 for security, auth, data loss, or concurrency), grades findings as blocker, should, or nit, keeps a findings ledger, and stops when both agents agree or a dispute goes to the user. Adapted from `sol-loop` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT) at `1a1d7b0`.
+- `catalog.yaml` entry and `README.md` skills table row.
+
+### Why
+`council` (three reviewers) is for big decisions. A single-reviewer loop is cheap enough to run on every PR, and its round budget and severity rules keep review from growing the diff. Upstream `sol-loop` is hardwired to GPT Sol and T3 Code, so it is rewritten rather than forked.
+
+### Notes
+- Not a frozen fork: `upstream` is `null` in the catalog and there is nothing to re-sync. Attribution is in the skill and the catalog notes.
+- The EEA override treats a missing test for a behavior change under the SonarQube coverage gate as a should, not a nit.
+
+---
+
 ## 2026-12-10 — Add Six tstack Pull Request Workflow Skills
 
 ### Added
