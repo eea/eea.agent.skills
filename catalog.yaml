@@ -667,7 +667,20 @@ skills:
     version: "1.0.0"
     eeaspecific: false
     added_date: "2026-12-12"
-    notes: Adapted (not a frozen fork) from the sol-loop skill in t3dotgg/tstack (MIT) at 1a1d7b0. The reviewer is any strong model from another provider the developer can reach, instead of GPT Sol, and delegation is mapped to T3 Code, OpenCode, Codex, and Claude Code. No upstream to re-sync.
+    notes: Adapted (not a frozen fork) from the sol-loop skill in t3dotgg/tstack (MIT) at 1a1d7b0. The reviewer is any strong model from another provider the developer can reach, instead of GPT Sol, and delegation is mapped to T3 Code, OpenCode, Codex, and Claude Code. No upstream to re-sync. Used by ready-pr.
+
+  - id: ready-pr
+    name: Ready PR
+    description: Take a task end to end to a pull request ready for the user to merge: prove, review, file, and babysit it, then stop without merging.
+    category: software-development
+    upstream: null
+    triggers:
+      - ready-pr
+      - ready pr
+    version: "1.0.0"
+    eeaspecific: false
+    added_date: "2026-12-12"
+    notes: Adapted (not a frozen fork) from full-send and full-stop in t3dotgg/tstack (MIT) at 1a1d7b0. Commits and pushes only to the task's own branch, never merges, and follows project test-method rules. No upstream to re-sync.
 
 # Future skills placeholder
 # - chart: Data visualization and chart generation

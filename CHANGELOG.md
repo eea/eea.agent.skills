@@ -6,6 +6,21 @@ This project uses **date-based versioning** (YYYY-MM-DD) rather than semantic ve
 
 ---
 
+## 2026-12-12 — Add ready-pr Skill
+
+### Added
+- `ready-pr` — takes a task through implementation, proof, cross-model review, PR filing, and CI follow-up, then stops at the user's merge gate. Adapted from `full-send` and `full-stop` in [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT) at `1a1d7b0`.
+- `catalog.yaml` entry and `README.md` skills table row.
+
+### Why
+Combines the useful end-to-end workflow from `full-send` and `full-stop` without autonomous merging or overriding project test-method rules. The explicit `ready-pr` trigger authorizes commits and pushes only on the task's own branch.
+
+### Notes
+- Not a frozen fork: `upstream` is `null` in the catalog and there is nothing to re-sync. Attribution is in the skill and the catalog notes.
+- EEA overrides require Jenkins, SonarQube, and Trivy gates, plus the repository's documented test and coverage rules.
+
+---
+
 ## 2026-12-12 — Add review-loop Skill
 
 ### Added
